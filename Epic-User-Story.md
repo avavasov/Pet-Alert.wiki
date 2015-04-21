@@ -1,1 +1,3 @@
-Welcome to the Pet-Alert wiki!
+Epic User Story - Pet Alert
+
+As a pet owner I want to be able to find my pet using the pet alert app. 
