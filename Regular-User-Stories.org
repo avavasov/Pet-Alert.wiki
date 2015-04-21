@@ -1,0 +1,17 @@
+1) Design Main User Interface <br>
+**Priority:** Medium<br>
+**Time Estimate:** 2 weeks (5/5/2015)
+
+
+2) Create a questionnaire<br>
+**Priority:** High<br>
+**Time Estimate:** 1 week (4/28/2015)
+
+
+3) Create a profile template<br>
+**Priority:** High<br>
+**Time Estimate:** 1 week (4/28/2015)
+
+4) Figure out how to make it all work together<br>
+**Priority:** Low<br>
+**Time Estimate:** 3 weeks (5/12/2015)
