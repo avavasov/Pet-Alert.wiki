@@ -1,17 +1,21 @@
-1) Design Main User Interface <br>
+1) **Task:** Design Main User Interface <br>
+**User Story:**The user of the app will use the interface to either post or search for postings by other users via the main menue interface <br>
 **Priority:** Medium<br>
 **Time Estimate:** 2 weeks (5/5/2015)
 
 
-2) Create a questionnaire<br>
+2) **Task:** Create a questionnaire<br>
+**User Story:** App users will fill out the questionnaire in order to create a lost/found animal posting on the app.<br>
 **Priority:** High<br>
 **Time Estimate:** 1 week (4/28/2015)
 
 
-3) Create a profile template<br>
+3)**Task:** Create a profile template<br>
+**User Story:** As an app user, I want to be able to create a pet profile or view other pet profiles, in order to look for a lost animal. <br>
 **Priority:** High<br>
 **Time Estimate:** 1 week (4/28/2015)
 
-4) Figure out how to make it all work together<br>
+4) **Task:** Figure out how to make it all work together<br>
+**User Story:** As the app designer, I want to be able to combine the functionality of the various parts of the app, in order to create a unified experience. <br>
 **Priority:** Low<br>
 **Time Estimate:** 3 weeks (5/12/2015)
